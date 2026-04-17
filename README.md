@@ -2,4 +2,4 @@
 - Salade
 - Tomate
 - Cornichon
-- Fromage
+- Fromages
